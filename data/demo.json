@@ -1,0 +1,110 @@
+[
+  {
+    "id": "SIM-01",
+    "name": "模擬住宅甲",
+    "category": "住宅",
+    "longitude": 120.6468,
+    "latitude": 24.1801,
+    "source": "SiteLens 教學模擬，非現地調查",
+    "is_simulated": true
+  },
+  {
+    "id": "SIM-02",
+    "name": "模擬住宅乙",
+    "category": "住宅",
+    "longitude": 120.647,
+    "latitude": 24.1839,
+    "source": "SiteLens 教學模擬，非現地調查",
+    "is_simulated": true
+  },
+  {
+    "id": "SIM-03",
+    "name": "模擬市集甲",
+    "category": "商業",
+    "longitude": 120.6474,
+    "latitude": 24.1788,
+    "source": "SiteLens 教學模擬，非現地調查",
+    "is_simulated": true
+  },
+  {
+    "id": "SIM-04",
+    "name": "模擬商店乙",
+    "category": "商業",
+    "longitude": 120.645,
+    "latitude": 24.1774,
+    "source": "SiteLens 教學模擬，非現地調查",
+    "is_simulated": true
+  },
+  {
+    "id": "SIM-05",
+    "name": "模擬學習中心甲",
+    "category": "教育",
+    "longitude": 120.6448,
+    "latitude": 24.1791,
+    "source": "SiteLens 教學模擬，非現地調查",
+    "is_simulated": true
+  },
+  {
+    "id": "SIM-06",
+    "name": "模擬公車站甲",
+    "category": "交通",
+    "longitude": 120.6475,
+    "latitude": 24.1811,
+    "source": "SiteLens 教學模擬，非現地調查",
+    "is_simulated": true
+  },
+  {
+    "id": "SIM-07",
+    "name": "模擬停車場乙",
+    "category": "交通",
+    "longitude": 120.649,
+    "latitude": 24.1759,
+    "source": "SiteLens 教學模擬，非現地調查",
+    "is_simulated": true
+  },
+  {
+    "id": "SIM-08",
+    "name": "模擬公園甲",
+    "category": "綠地",
+    "longitude": 120.6442,
+    "latitude": 24.1815,
+    "source": "SiteLens 教學模擬，非現地調查",
+    "is_simulated": true
+  },
+  {
+    "id": "SIM-09",
+    "name": "模擬綠地乙",
+    "category": "綠地",
+    "longitude": 120.6441,
+    "latitude": 24.1859,
+    "source": "SiteLens 教學模擬，非現地調查",
+    "is_simulated": true
+  },
+  {
+    "id": "SIM-10",
+    "name": "模擬診所甲",
+    "category": "醫療",
+    "longitude": 120.6486,
+    "latitude": 24.1786,
+    "source": "SiteLens 教學模擬，非現地調查",
+    "is_simulated": true
+  },
+  {
+    "id": "SIM-11",
+    "name": "模擬服務站甲",
+    "category": "公共設施",
+    "longitude": 120.6438,
+    "latitude": 24.1805,
+    "source": "SiteLens 教學模擬，非現地調查",
+    "is_simulated": true
+  },
+  {
+    "id": "SIM-12",
+    "name": "模擬服務站乙",
+    "category": "公共設施",
+    "longitude": 120.6445,
+    "latitude": 24.1736,
+    "source": "SiteLens 教學模擬，非現地調查",
+    "is_simulated": true
+  }
+]

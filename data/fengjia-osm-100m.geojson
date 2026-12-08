@@ -1,0 +1,3893 @@
+{
+  "type": "FeatureCollection",
+  "attribution": "© OpenStreetMap contributors",
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "source": "https://ovp.dresel.systems/api-as/interpreter",
+  "fetched_at": "2026-12-07T11:44:06.308Z",
+  "osm_data_timestamp": "2026-12-06T21:21:20Z",
+  "query": {
+    "name": "逢甲大學周邊",
+    "lat": 24.1794,
+    "lng": 120.6461,
+    "radius": 100,
+    "buildings": true,
+    "facilities": true
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/262625994",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 262625994,
+        "name": "育樂館",
+        "tags": {
+          "building": "university",
+          "building:levels": "3",
+          "name": "育樂館",
+          "name:en": "Recreation Building",
+          "name:zh": "育樂館"
+        },
+        "category": "未知機能",
+        "kind": "building",
+        "height": null,
+        "levels": "3",
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": null,
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6466372,
+              24.1806466
+            ],
+            [
+              120.6466672,
+              24.179964
+            ],
+            [
+              120.6469132,
+              24.179973
+            ],
+            [
+              120.6472172,
+              24.1799841
+            ],
+            [
+              120.6472069,
+              24.1801958
+            ],
+            [
+              120.6471955,
+              24.1804789
+            ],
+            [
+              120.6471872,
+              24.1806667
+            ],
+            [
+              120.6466372,
+              24.1806466
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/283040765",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 283040765,
+        "name": "語文大樓",
+        "tags": {
+          "building": "university",
+          "building:levels": "3",
+          "name": "語文大樓",
+          "name:en": "Language Building",
+          "name:zh": "語文大樓"
+        },
+        "category": "未知機能",
+        "kind": "building",
+        "height": null,
+        "levels": "3",
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": null,
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6468367,
+              24.1798423
+            ],
+            [
+              120.6468368,
+              24.1796409
+            ],
+            [
+              120.6473149,
+              24.1796448
+            ],
+            [
+              120.6473125,
+              24.179845
+            ],
+            [
+              120.6468367,
+              24.1798423
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/314203280",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 314203280,
+        "name": "青雲大樓",
+        "tags": {
+          "building": "apartments",
+          "building:levels": "7",
+          "name": "青雲大樓"
+        },
+        "category": "未知機能",
+        "kind": "building",
+        "height": null,
+        "levels": "7",
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": null,
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6453907,
+              24.1787312
+            ],
+            [
+              120.6453896,
+              24.1785929
+            ],
+            [
+              120.6455241,
+              24.1785949
+            ],
+            [
+              120.6455228,
+              24.178612
+            ],
+            [
+              120.6457125,
+              24.1786133
+            ],
+            [
+              120.6457115,
+              24.1787062
+            ],
+            [
+              120.6456631,
+              24.1787341
+            ],
+            [
+              120.6453907,
+              24.1787312
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/314203282",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 314203282,
+        "name": null,
+        "tags": {
+          "building": "apartments",
+          "building:levels": "12"
+        },
+        "category": "未知機能",
+        "kind": "building",
+        "height": null,
+        "levels": "12",
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": null,
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6452378,
+              24.1789115
+            ],
+            [
+              120.645369,
+              24.1789128
+            ],
+            [
+              120.645368,
+              24.1789991
+            ],
+            [
+              120.6453943,
+              24.1789994
+            ],
+            [
+              120.6453917,
+              24.1792236
+            ],
+            [
+              120.6453609,
+              24.1792233
+            ],
+            [
+              120.6453602,
+              24.17928
+            ],
+            [
+              120.6452855,
+              24.1792792
+            ],
+            [
+              120.6451901,
+              24.1792783
+            ],
+            [
+              120.645194,
+              24.1789423
+            ],
+            [
+              120.6452378,
+              24.1789115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/314203286",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 314203286,
+        "name": "碧根廣場",
+        "tags": {
+          "building": "commercial",
+          "name": "碧根廣場",
+          "shop": "mall"
+        },
+        "category": "未知機能",
+        "kind": "building",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": null,
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6459252,
+              24.1787351
+            ],
+            [
+              120.6459278,
+              24.1784325
+            ],
+            [
+              120.6460439,
+              24.1783371
+            ],
+            [
+              120.6459025,
+              24.1782088
+            ],
+            [
+              120.6459015,
+              24.1781337
+            ],
+            [
+              120.6457898,
+              24.1781346
+            ],
+            [
+              120.64579,
+              24.1780345
+            ],
+            [
+              120.645841,
+              24.1779937
+            ],
+            [
+              120.6460527,
+              24.17799
+            ],
+            [
+              120.646049,
+              24.1780399
+            ],
+            [
+              120.6461716,
+              24.1780504
+            ],
+            [
+              120.6462936,
+              24.1781689
+            ],
+            [
+              120.6462915,
+              24.1782569
+            ],
+            [
+              120.646257,
+              24.178263
+            ],
+            [
+              120.6462604,
+              24.1783184
+            ],
+            [
+              120.6462282,
+              24.1783251
+            ],
+            [
+              120.6462204,
+              24.1783756
+            ],
+            [
+              120.6461026,
+              24.1784599
+            ],
+            [
+              120.6462856,
+              24.1786492
+            ],
+            [
+              120.6462882,
+              24.1787355
+            ],
+            [
+              120.6459252,
+              24.1787351
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/340928987",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 340928987,
+        "name": null,
+        "tags": {
+          "building": "apartments",
+          "building:levels": "6"
+        },
+        "category": "未知機能",
+        "kind": "building",
+        "height": null,
+        "levels": "6",
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": null,
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6454997,
+              24.1796993
+            ],
+            [
+              120.645681,
+              24.179705
+            ],
+            [
+              120.6456694,
+              24.1800161
+            ],
+            [
+              120.6454958,
+              24.1799393
+            ],
+            [
+              120.6454997,
+              24.1796993
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/340928988",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 340928988,
+        "name": null,
+        "tags": {
+          "building": "yes",
+          "building:levels": "5"
+        },
+        "category": "未知機能",
+        "kind": "building",
+        "height": null,
+        "levels": "5",
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": null,
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6456286,
+              24.1792292
+            ],
+            [
+              120.6456885,
+              24.1792351
+            ],
+            [
+              120.6456814,
+              24.1794797
+            ],
+            [
+              120.6455595,
+              24.1794792
+            ],
+            [
+              120.645568,
+              24.1792471
+            ],
+            [
+              120.6455957,
+              24.1792283
+            ],
+            [
+              120.6456286,
+              24.1792292
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/402105180",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 402105180,
+        "name": "建築館",
+        "tags": {
+          "addr:city": "臺中市",
+          "addr:country": "TW",
+          "addr:district": "西屯區",
+          "addr:full": "臺中市西屯區文華路100號",
+          "addr:housenumber": "100",
+          "addr:street": "文華路",
+          "building": "university",
+          "building:levels": "4",
+          "name": "建築館",
+          "name:en": "Architecture Building",
+          "name:zh": "建築館"
+        },
+        "category": "未知機能",
+        "kind": "building",
+        "height": null,
+        "levels": "4",
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": null,
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6466543,
+              24.1794275
+            ],
+            [
+              120.6468394,
+              24.1794324
+            ],
+            [
+              120.6468368,
+              24.1796409
+            ],
+            [
+              120.6468367,
+              24.1798423
+            ],
+            [
+              120.6466452,
+              24.179842
+            ],
+            [
+              120.6466476,
+              24.1796163
+            ],
+            [
+              120.6466543,
+              24.1794275
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/405071374",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 405071374,
+        "name": "逢甲大學大門警衛室",
+        "tags": {
+          "building": "yes",
+          "building:levels": "1",
+          "name": "逢甲大學大門警衛室"
+        },
+        "category": "未知機能",
+        "kind": "building",
+        "height": null,
+        "levels": "1",
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": null,
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6465498,
+              24.1787657
+            ],
+            [
+              120.6465494,
+              24.1786955
+            ],
+            [
+              120.6466361,
+              24.1786939
+            ],
+            [
+              120.6466357,
+              24.1787318
+            ],
+            [
+              120.6465923,
+              24.1787334
+            ],
+            [
+              120.6465927,
+              24.1787654
+            ],
+            [
+              120.6465498,
+              24.1787657
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/406370377",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 406370377,
+        "name": "忠勤樓",
+        "tags": {
+          "addr:city": "臺中市",
+          "addr:country": "TW",
+          "addr:district": "西屯區",
+          "addr:full": "臺中市西屯區文華路100號",
+          "addr:housenumber": "100",
+          "addr:street": "文華路",
+          "building": "university",
+          "building:levels": "8",
+          "name": "忠勤樓",
+          "name:en": "Jong-Chin Building",
+          "name:zh": "忠勤樓"
+        },
+        "category": "未知機能",
+        "kind": "building",
+        "height": null,
+        "levels": "8",
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": null,
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6473329,
+              24.1794373
+            ],
+            [
+              120.6468394,
+              24.1794324
+            ],
+            [
+              120.6466543,
+              24.1794275
+            ],
+            [
+              120.6466624,
+              24.1790353
+            ],
+            [
+              120.6473371,
+              24.1790484
+            ],
+            [
+              120.6473329,
+              24.1794373
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/408233305",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 408233305,
+        "name": null,
+        "tags": {
+          "building": "residential",
+          "building:levels": "6"
+        },
+        "category": "未知機能",
+        "kind": "building",
+        "height": null,
+        "levels": "6",
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": null,
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6451838,
+              24.1800241
+            ],
+            [
+              120.6451863,
+              24.1798405
+            ],
+            [
+              120.6454342,
+              24.1798434
+            ],
+            [
+              120.645432,
+              24.1800016
+            ],
+            [
+              120.6453776,
+              24.180001
+            ],
+            [
+              120.6453773,
+              24.1800263
+            ],
+            [
+              120.6451838,
+              24.1800241
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/521721220",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 521721220,
+        "name": "瓊園大廈",
+        "tags": {
+          "building": "commercial",
+          "building:levels": "6",
+          "name": "瓊園大廈"
+        },
+        "category": "未知機能",
+        "kind": "building",
+        "height": null,
+        "levels": "6",
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": null,
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6464143,
+              24.1790801
+            ],
+            [
+              120.6458513,
+              24.1790739
+            ],
+            [
+              120.6458513,
+              24.1791155
+            ],
+            [
+              120.6457856,
+              24.1791173
+            ],
+            [
+              120.6457863,
+              24.1790763
+            ],
+            [
+              120.6457481,
+              24.179072
+            ],
+            [
+              120.6457461,
+              24.1789344
+            ],
+            [
+              120.6458033,
+              24.1789
+            ],
+            [
+              120.6463827,
+              24.178902
+            ],
+            [
+              120.6464192,
+              24.1789376
+            ],
+            [
+              120.6464143,
+              24.1790801
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/951481358",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 951481358,
+        "name": "鴻福大廈",
+        "tags": {
+          "building": "apartments",
+          "building:levels": "7",
+          "name": "鴻福大廈"
+        },
+        "category": "未知機能",
+        "kind": "building",
+        "height": null,
+        "levels": "7",
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": null,
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6457606,
+              24.1800594
+            ],
+            [
+              120.6457619,
+              24.1799897
+            ],
+            [
+              120.6457979,
+              24.1799674
+            ],
+            [
+              120.6461389,
+              24.1799729
+            ],
+            [
+              120.646137,
+              24.1800729
+            ],
+            [
+              120.645883,
+              24.1800688
+            ],
+            [
+              120.6458831,
+              24.1800614
+            ],
+            [
+              120.6457606,
+              24.1800594
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/951481359",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 951481359,
+        "name": null,
+        "tags": {
+          "building": "yes",
+          "building:levels": "6"
+        },
+        "category": "未知機能",
+        "kind": "building",
+        "height": null,
+        "levels": "6",
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": null,
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6454155,
+              24.1789079
+            ],
+            [
+              120.6455037,
+              24.1789095
+            ],
+            [
+              120.6456518,
+              24.1789113
+            ],
+            [
+              120.6456827,
+              24.1789482
+            ],
+            [
+              120.6456803,
+              24.1791083
+            ],
+            [
+              120.6454996,
+              24.1791075
+            ],
+            [
+              120.6454114,
+              24.179106
+            ],
+            [
+              120.6454155,
+              24.1789079
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/951481361",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 951481361,
+        "name": null,
+        "tags": {
+          "building": "residential",
+          "building:levels": "4"
+        },
+        "category": "未知機能",
+        "kind": "building",
+        "height": null,
+        "levels": "4",
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": null,
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6451925,
+              24.1792827
+            ],
+            [
+              120.6454372,
+              24.1792866
+            ],
+            [
+              120.6454268,
+              24.1798355
+            ],
+            [
+              120.6451821,
+              24.1798317
+            ],
+            [
+              120.6451925,
+              24.1792827
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/951484521",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 951484521,
+        "name": null,
+        "tags": {
+          "building": "yes"
+        },
+        "category": "未知機能",
+        "kind": "building",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": null,
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6453975,
+              24.1791639
+            ],
+            [
+              120.6454772,
+              24.1791644
+            ],
+            [
+              120.6455077,
+              24.1792822
+            ],
+            [
+              120.6455643,
+              24.1792816
+            ],
+            [
+              120.645562,
+              24.1793259
+            ],
+            [
+              120.6455328,
+              24.1793241
+            ],
+            [
+              120.6455013,
+              24.1793491
+            ],
+            [
+              120.6455355,
+              24.1794339
+            ],
+            [
+              120.6454416,
+              24.1794326
+            ],
+            [
+              120.6454433,
+              24.1793972
+            ],
+            [
+              120.645446,
+              24.1792803
+            ],
+            [
+              120.645393,
+              24.1792823
+            ],
+            [
+              120.6453975,
+              24.1791639
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/951493296",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 951493296,
+        "name": null,
+        "tags": {
+          "building": "yes",
+          "building:levels": "4"
+        },
+        "category": "未知機能",
+        "kind": "building",
+        "height": null,
+        "levels": "4",
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": null,
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6455633,
+              24.178501
+            ],
+            [
+              120.6457125,
+              24.1784988
+            ],
+            [
+              120.6457109,
+              24.1785747
+            ],
+            [
+              120.6456532,
+              24.1785726
+            ],
+            [
+              120.6455633,
+              24.178501
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/951493297",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 951493297,
+        "name": null,
+        "tags": {
+          "building": "yes",
+          "building:levels": "5"
+        },
+        "category": "未知機能",
+        "kind": "building",
+        "height": null,
+        "levels": "5",
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": null,
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6459193,
+              24.1785846
+            ],
+            [
+              120.645778,
+              24.1785837
+            ],
+            [
+              120.6457782,
+              24.1785534
+            ],
+            [
+              120.6459196,
+              24.1785543
+            ],
+            [
+              120.6459193,
+              24.1785846
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/951493298",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 951493298,
+        "name": null,
+        "tags": {
+          "building": "yes",
+          "building:levels": "5"
+        },
+        "category": "未知機能",
+        "kind": "building",
+        "height": null,
+        "levels": "5",
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": null,
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6457819,
+              24.1784383
+            ],
+            [
+              120.6459254,
+              24.1784404
+            ],
+            [
+              120.6459235,
+              24.1785507
+            ],
+            [
+              120.64578,
+              24.1785486
+            ],
+            [
+              120.6457819,
+              24.1784383
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/951493299",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 951493299,
+        "name": null,
+        "tags": {
+          "building": "yes",
+          "building:levels": "2"
+        },
+        "category": "未知機能",
+        "kind": "building",
+        "height": null,
+        "levels": "2",
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": null,
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6459157,
+              24.1787322
+            ],
+            [
+              120.6458306,
+              24.1787316
+            ],
+            [
+              120.6457712,
+              24.1786906
+            ],
+            [
+              120.6457715,
+              24.1786634
+            ],
+            [
+              120.6459191,
+              24.1786652
+            ],
+            [
+              120.6459157,
+              24.1787322
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/951493300",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 951493300,
+        "name": null,
+        "tags": {
+          "building": "yes",
+          "building:levels": "5"
+        },
+        "category": "未知機能",
+        "kind": "building",
+        "height": null,
+        "levels": "5",
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": null,
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6457734,
+              24.1785869
+            ],
+            [
+              120.6459219,
+              24.1785885
+            ],
+            [
+              120.6459209,
+              24.1786615
+            ],
+            [
+              120.6457724,
+              24.1786598
+            ],
+            [
+              120.6457734,
+              24.1785869
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/951493301",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 951493301,
+        "name": null,
+        "tags": {
+          "building": "apartments",
+          "building:levels": "6"
+        },
+        "category": "未知機能",
+        "kind": "building",
+        "height": null,
+        "levels": "6",
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": null,
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6462005,
+              24.1792399
+            ],
+            [
+              120.6464033,
+              24.1792418
+            ],
+            [
+              120.6463991,
+              24.1796141
+            ],
+            [
+              120.6461962,
+              24.1796121
+            ],
+            [
+              120.6462005,
+              24.1792399
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/951493302",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 951493302,
+        "name": null,
+        "tags": {
+          "building": "yes",
+          "building:levels": "4"
+        },
+        "category": "未知機能",
+        "kind": "building",
+        "height": null,
+        "levels": "4",
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": null,
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6459231,
+              24.1794121
+            ],
+            [
+              120.6461423,
+              24.1794201
+            ],
+            [
+              120.6461356,
+              24.1795701
+            ],
+            [
+              120.6459165,
+              24.179562
+            ],
+            [
+              120.6459231,
+              24.1794121
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/951493303",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 951493303,
+        "name": null,
+        "tags": {
+          "building": "yes",
+          "building:levels": "4"
+        },
+        "category": "未知機能",
+        "kind": "building",
+        "height": null,
+        "levels": "4",
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": null,
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6457599,
+              24.1791203
+            ],
+            [
+              120.6459262,
+              24.1791201
+            ],
+            [
+              120.6459266,
+              24.1793442
+            ],
+            [
+              120.645789,
+              24.1793444
+            ],
+            [
+              120.6457603,
+              24.179321
+            ],
+            [
+              120.6457599,
+              24.1791203
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/951493304",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 951493304,
+        "name": "光明華廈",
+        "tags": {
+          "building": "apartments",
+          "building:levels": "5",
+          "name": "光明華廈"
+        },
+        "category": "未知機能",
+        "kind": "building",
+        "height": null,
+        "levels": "5",
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": null,
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.6458953,
+              24.1797592
+            ],
+            [
+              120.6457412,
+              24.1797544
+            ],
+            [
+              120.6457533,
+              24.1794339
+            ],
+            [
+              120.6457873,
+              24.1794081
+            ],
+            [
+              120.6459083,
+              24.1794118
+            ],
+            [
+              120.6458953,
+              24.1797592
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1957888918",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 1957888918,
+        "name": "逢甲大學(福星路)",
+        "tags": {
+          "bench": "no",
+          "bus": "yes",
+          "highway": "bus_stop",
+          "name": "逢甲大學(福星路)",
+          "name:en": "Feng Chia University(Fuxing Road)",
+          "name:zh": "逢甲大學(福星路)",
+          "network": "臺中市市區公車",
+          "network:en": "Taichung City Bus",
+          "network:nan": "Tâi-tiong-chhī Chhī-khu Kong-chhia",
+          "network:nan-Hant": "臺中市市區公車",
+          "network:nan-Latn-pehoeji": "Tâi-tiong-chhī Chhī-khu Kong-chhia",
+          "network:nan-Latn-tailo": "Tâi-tiong-tshī Tshī-khu Kong-tshia",
+          "network:wikidata": "Q3462238",
+          "network:zh": "臺中市市區公車",
+          "operator": "臺中公車聯營管理委員會",
+          "public_transport": "platform",
+          "ref": "4586",
+          "shelter": "no",
+          "wheelchair": "yes"
+        },
+        "category": "交通",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "bus_stop",
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6451627,
+          24.1792758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1957891592",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 1957891592,
+        "name": "萊爾富",
+        "tags": {
+          "addr:city": "臺中市",
+          "addr:country": "TW",
+          "addr:district": "西屯區",
+          "addr:full": "40742臺中市西屯區逢甲路2號",
+          "addr:housenumber": "2",
+          "addr:postcode": "40742",
+          "addr:street": "逢甲路",
+          "atm": "yes",
+          "branch": "台中逢甲店",
+          "brand": "萊爾富",
+          "brand:en": "Hi-Life",
+          "brand:wikidata": "Q11326216",
+          "brand:zh": "萊爾富",
+          "name": "萊爾富",
+          "name:en": "Hi-Life",
+          "name:zh": "萊爾富",
+          "opening_hours": "24/7",
+          "operator": "萊爾富國際股份有限公司",
+          "payment:ep_easycard": "yes",
+          "payment:ep_ipass": "yes",
+          "phone": "+886-4-2452-5423",
+          "ref": "2064",
+          "shop": "convenience",
+          "source": "網路",
+          "website": "http://www.hilife.com.tw/",
+          "wheelchair": "yes"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6463838,
+          24.1789638
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1972448949",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 1972448949,
+        "name": "屈臣氏",
+        "tags": {
+          "addr:city": "臺中市",
+          "addr:country": "TW",
+          "addr:district": "西屯區",
+          "addr:full": "407033臺中市西屯區福星路427號",
+          "addr:housenumber": "427",
+          "addr:postcode": "407033",
+          "addr:street": "福星路",
+          "branch": "逢甲門市",
+          "brand": "屈臣氏",
+          "brand:en": "Watsons",
+          "brand:wikidata": "Q7974785",
+          "brand:zh": "屈臣氏",
+          "name": "屈臣氏",
+          "name:en": "Watsons",
+          "name:zh": "屈臣氏",
+          "opening_hours": "24/7",
+          "operator": "台灣屈臣氏個人用品商店股份有限公司",
+          "payment:cash": "yes",
+          "payment:ep_easycard": "yes",
+          "phone": "+886 4 2451 0153",
+          "shop": "chemist",
+          "website": "https://www.watsons.com.tw/",
+          "wheelchair": "no"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6452592,
+          24.1791017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3202497924",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 3202497924,
+        "name": "光南大批發",
+        "tags": {
+          "addr:city": "臺中市",
+          "addr:country": "TW",
+          "addr:district": "西屯區",
+          "addr:floor": "-1",
+          "addr:full": "407033臺中市西屯區福星路427號B1",
+          "addr:housenumber": "427",
+          "addr:postcode": "407033",
+          "addr:street": "福星路",
+          "branch": "台中逢甲門市",
+          "fax": "+886 4 2451 8058",
+          "name": "光南大批發",
+          "name:zh": "光南大批發",
+          "opening_hours": "Mo-Su 10:30-22:30",
+          "operator": "笑笑笑國際股份有限公司",
+          "phone": "+886 4 2451 8258",
+          "shop": "stationery",
+          "website": "https://knn.com.tw/",
+          "wheelchair": "no"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6452782,
+          24.1789587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3376178993",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 3376178993,
+        "name": "半蹲廚房",
+        "tags": {
+          "addr:city": "臺中市",
+          "addr:country": "TW",
+          "addr:district": "西屯區",
+          "addr:full": "臺中市西屯區逢甲路20巷28弄3號",
+          "addr:housenumber": "3",
+          "addr:street": "逢甲路20巷28弄",
+          "amenity": "restaurant",
+          "cuisine": "regional",
+          "name": "半蹲廚房"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6459061,
+          24.1799921
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3376180993",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 3376180993,
+        "name": "台灣寶島美食",
+        "tags": {
+          "addr:city": "臺中市",
+          "addr:country": "TW",
+          "addr:district": "西屯區",
+          "addr:full": "臺中市西屯區逢甲路20巷28弄9號",
+          "addr:housenumber": "9",
+          "addr:street": "逢甲路20巷28弄",
+          "amenity": "restaurant",
+          "name": "台灣寶島美食"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6461264,
+          24.1800355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3376190593",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 3376190593,
+        "name": "九州豚骨拉麵",
+        "tags": {
+          "addr:city": "臺中市",
+          "addr:country": "TW",
+          "addr:district": "西屯區",
+          "addr:full": "臺中市西屯區逢甲路20巷26之2號",
+          "addr:housenumber": "26之2",
+          "addr:street": "逢甲路20巷",
+          "amenity": "restaurant",
+          "cuisine": "japanese",
+          "name": "九州豚骨拉麵",
+          "opening_hours": "Mo-Sa 11:00-21:00"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6459252,
+          24.1798207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3376190594",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 3376190594,
+        "name": "焙客鄉村廚房",
+        "tags": {
+          "addr:city": "臺中市",
+          "addr:country": "TW",
+          "addr:district": "西屯區",
+          "addr:full": "臺中市西屯區逢甲路20巷28弄7號",
+          "addr:housenumber": "7",
+          "addr:street": "逢甲路20巷28弄",
+          "amenity": "restaurant",
+          "name": "焙客鄉村廚房"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.646044,
+          24.1800298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3719864994",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 3719864994,
+        "name": null,
+        "tags": {
+          "amenity": "drinking_water",
+          "description": "逢甲大學忠勤樓1F",
+          "hot_water": "yes",
+          "iced_water": "no",
+          "level": "1",
+          "note": "提供溫、熱水",
+          "opening_hours": "06:00-23:00",
+          "warm_water": "yes",
+          "wheelchair": "yes"
+        },
+        "category": "待分類",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6468986,
+          24.1790971
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4066204422",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4066204422,
+        "name": "朴大哥的韓式炸雞",
+        "tags": {
+          "addr:city": "臺中市",
+          "addr:country": "TW",
+          "addr:district": "西屯區",
+          "addr:full": "40742臺中市西屯區逢甲路20巷28弄5號",
+          "addr:housenumber": "5",
+          "addr:postcode": "40742",
+          "addr:street": "逢甲路20巷28弄",
+          "amenity": "restaurant",
+          "cuisine": "korean",
+          "facebook": "https://www.facebook.com/%E6%9C%B4%E5%A4%A7%E5%93%A5%E7%9A%84%E9%9F%93%E5%BC%8F%E7%82%B8%E9%9B%9E-263382667079429/",
+          "name": "朴大哥的韓式炸雞",
+          "name:zh": "朴大哥的韓式炸雞",
+          "opening_hours": "Su-Th 17:00-02:00; Fr-Sa 17:00-03:00"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6459855,
+          24.1799958
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4074606399",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4074606399,
+        "name": "女廁",
+        "tags": {
+          "amenity": "toilets",
+          "female": "yes",
+          "name": "女廁"
+        },
+        "category": "待分類",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6467761,
+          24.1791906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4074641171",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4074641171,
+        "name": "語言大樓吸菸區",
+        "tags": {
+          "amenity": "smoking_area",
+          "name": "語言大樓吸菸區"
+        },
+        "category": "待分類",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6466566,
+          24.1795996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4075097884",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4075097884,
+        "name": "成績單列印機",
+        "tags": {
+          "name": "成績單列印機",
+          "shop": "kiosk"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.646815,
+          24.1791089
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4075098793",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4075098793,
+        "name": null,
+        "tags": {
+          "amenity": "drinking_water"
+        },
+        "category": "待分類",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6468505,
+          24.1796731
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4076151692",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4076151692,
+        "name": null,
+        "tags": {
+          "amenity": "waste_basket"
+        },
+        "category": "待分類",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6468102,
+          24.1791912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4076151693",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4076151693,
+        "name": null,
+        "tags": {
+          "amenity": "toilets"
+        },
+        "category": "待分類",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6468117,
+          24.1795313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4076240718",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4076240718,
+        "name": "建築系",
+        "tags": {
+          "name": "建築系",
+          "office": "educational_institution"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6466906,
+          24.1790764
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4076254197",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4076254197,
+        "name": "垃圾桶",
+        "tags": {
+          "amenity": "waste_basket",
+          "name": "垃圾桶"
+        },
+        "category": "待分類",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6467388,
+          24.17907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4076256974",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4076256974,
+        "name": "飲料販買機",
+        "tags": {
+          "amenity": "vending_machine",
+          "name": "飲料販買機",
+          "vending": "drinks"
+        },
+        "category": "待分類",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6467054,
+          24.1796392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4076368866",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4076368866,
+        "name": "忠勤樓7F西側吸菸區",
+        "tags": {
+          "amenity": "smoking_area",
+          "name": "忠勤樓7F西側吸菸區"
+        },
+        "category": "待分類",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6466332,
+          24.179147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4076395801",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4076395801,
+        "name": "雞蛋花",
+        "tags": {
+          "description": "夜鷺停泊區",
+          "leisure": "garden",
+          "name": "雞蛋花"
+        },
+        "category": "綠地",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6467025,
+          24.1790095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4077644494",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4077644494,
+        "name": null,
+        "tags": {
+          "amenity": "drinking_water"
+        },
+        "category": "待分類",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6469723,
+          24.1792767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4078340020",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4078340020,
+        "name": "圖書館建都分館",
+        "tags": {
+          "amenity": "library",
+          "name": "圖書館建都分館"
+        },
+        "category": "教育",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6468829,
+          24.1792701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4079576780",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4079576780,
+        "name": null,
+        "tags": {
+          "amenity": "toilets"
+        },
+        "category": "待分類",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.646775,
+          24.1791439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4080171477",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4080171477,
+        "name": null,
+        "tags": {
+          "amenity": "vending_machine",
+          "vending": "drinks"
+        },
+        "category": "待分類",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6469896,
+          24.1791586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4082550369",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4082550369,
+        "name": null,
+        "tags": {
+          "amenity": "drinking_water"
+        },
+        "category": "待分類",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6466982,
+          24.178994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4082972621",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4082972621,
+        "name": "忠勤802教室",
+        "tags": {
+          "name": "忠勤802教室",
+          "office": "educational_institution"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6469258,
+          24.1792668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4083023173",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4083023173,
+        "name": "減速慢行 標誌",
+        "tags": {
+          "information": "board",
+          "name": "減速慢行 標誌",
+          "tourism": "information"
+        },
+        "category": "待分類",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6466023,
+          24.1790501
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4101969147",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4101969147,
+        "name": "BIOCHEM",
+        "tags": {
+          "addr:city": "臺中市",
+          "addr:country": "TW",
+          "addr:district": "西屯區",
+          "addr:full": "407033臺中市西屯區福星路415號",
+          "addr:housenumber": "415",
+          "addr:postcode": "407033",
+          "addr:street": "福星路",
+          "branch": "逢甲直營店",
+          "name": "BIOCHEM",
+          "opening_hours": "Mo-Su 12:00-22:30",
+          "operator": "倍優生物科技股份有限公司",
+          "phone": "+886 4 2451 3199",
+          "shop": "chemist",
+          "website": "https://app.arwin.com.tw/"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6452479,
+          24.1793906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4101969151",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4101969151,
+        "name": "50% FIFTY PERCENT",
+        "tags": {
+          "addr:city": "臺中市",
+          "addr:country": "TW",
+          "addr:district": "西屯區",
+          "addr:full": "407033臺中市西屯區福星路417號1至3樓、419號1至3樓",
+          "addr:housenumber": "417",
+          "addr:postcode": "407033",
+          "addr:street": "福星路",
+          "branch": "台中福星店",
+          "name": "50% FIFTY PERCENT",
+          "opening_hours": "Mo-Su 13:00-23:00",
+          "operator": "匯姿股份有限公司",
+          "phone": "+886 4 2707 3378",
+          "shop": "clothes",
+          "website": "https://www.50-shop.com/"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6452476,
+          24.1793293
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4101969158",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4101969158,
+        "name": "Under Armour",
+        "tags": {
+          "brand": "Under Armour",
+          "brand:wikidata": "Q2031485",
+          "clothes": "men;women",
+          "name": "Under Armour",
+          "shop": "clothes"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6452456,
+          24.1795271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4101969162",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4101969162,
+        "name": "四季流行館",
+        "tags": {
+          "addr:city": "臺中市",
+          "addr:country": "TW",
+          "addr:district": "西屯區",
+          "addr:full": "407033臺中市西屯區福星路395號",
+          "addr:housenumber": "395",
+          "addr:postcode": "407033",
+          "addr:street": "福星路",
+          "branch": "2館",
+          "name": "四季流行館",
+          "name:zh": "四季流行館",
+          "phone": "+886 4 2452 3231",
+          "shop": "gift"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6452306,
+          24.1798113
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4101969166",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4101969166,
+        "name": "寶島眼鏡",
+        "tags": {
+          "addr:city": "臺中市",
+          "addr:country": "TW",
+          "addr:district": "西屯區",
+          "addr:floor": "1",
+          "addr:full": "407033臺中市西屯區福星路399號1樓",
+          "addr:housenumber": "399",
+          "addr:postcode": "407033",
+          "addr:street": "福星路",
+          "brand": "寶島眼鏡",
+          "brand:en": "Eye Smart",
+          "brand:wikidata": "Q62391741",
+          "brand:zh": "寶島眼鏡",
+          "brand:zh-Hans": "宝岛眼镜",
+          "brand:zh-Hant": "寶島眼鏡",
+          "name": "寶島眼鏡",
+          "name:en": "Eye Smart",
+          "name:zh": "寶島眼鏡",
+          "name:zh-Hans": "宝岛眼镜",
+          "name:zh-Hant": "寶島眼鏡",
+          "operator": "寶島光學科技股份有限公司",
+          "shop": "optician"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6452315,
+          24.1797233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4101969170",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4101969170,
+        "name": "弘安養生按摩",
+        "tags": {
+          "name": "弘安養生按摩",
+          "shop": "massage"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6452311,
+          24.179765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4101969175",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4101969175,
+        "name": "TENGA SHOP",
+        "tags": {
+          "addr:city": "臺中市",
+          "addr:country": "TW",
+          "addr:district": "西屯區",
+          "addr:full": "407033臺中市西屯區福星路411號",
+          "addr:housenumber": "411",
+          "addr:postcode": "407033",
+          "addr:street": "福星路",
+          "branch": "逢甲店",
+          "name": "TENGA SHOP",
+          "opening_hours": "Mo-Su 13:00-24:00",
+          "phone": "+886 4 2708 7168",
+          "shop": "erotic"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6452461,
+          24.1794711
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4101970594",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4101970594,
+        "name": "野獸國玩具",
+        "tags": {
+          "addr:city": "臺中市",
+          "addr:country": "TW",
+          "addr:district": "西屯區",
+          "addr:full": "407033臺中市西屯區福星路401號",
+          "addr:housenumber": "401",
+          "addr:postcode": "407033",
+          "addr:street": "福星路",
+          "branch": "台中逢甲店",
+          "name": "野獸國玩具",
+          "name:zh": "野獸國玩具",
+          "opening_hours": "Mo-Su 14:00-22:00",
+          "phone": "+886 4 2452 7293",
+          "shop": "toys"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6452319,
+          24.1796824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4101970595",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4101970595,
+        "name": "龍涎居",
+        "tags": {
+          "addr:city": "臺中市",
+          "addr:country": "TW",
+          "addr:district": "西屯區",
+          "addr:full": "407033臺中市西屯區福星路405號",
+          "addr:housenumber": "405",
+          "addr:postcode": "407033",
+          "addr:street": "福星路",
+          "amenity": "restaurant",
+          "branch": "逢甲店",
+          "name": "龍涎居",
+          "name:zh": "龍涎居",
+          "phone": "+886 4 2451 8283",
+          "website": "https://www.longsian.com/"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6452327,
+          24.1795981
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4225624083",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4225624083,
+        "name": "胖媽媽大腸麵線肉粽店",
+        "tags": {
+          "amenity": "restaurant",
+          "cuisine": "rice_dumpling",
+          "name": "胖媽媽大腸麵線肉粽店"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.645769,
+          24.179961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5081181333",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 5081181333,
+        "name": "全家便利商店",
+        "tags": {
+          "addr:city": "臺中市",
+          "addr:country": "TW",
+          "addr:district": "西屯區",
+          "addr:full": "40742臺中市西屯區文華路105-10號",
+          "addr:housenumber": "105-10",
+          "addr:postcode": "40742",
+          "addr:street": "文華路",
+          "branch": "台中福氣店",
+          "brand": "全家便利商店",
+          "brand:en": "FamilyMart",
+          "brand:ja": "ファミリーマート",
+          "brand:wikidata": "Q10891564",
+          "brand:zh": "全家便利商店",
+          "internet_access": "no",
+          "name": "全家便利商店",
+          "name:en": "FamilyMart",
+          "name:zh": "全家便利商店",
+          "opening_hours": "24/7",
+          "operator": "全家便利商店股份有限公司",
+          "payment:ep_easycard": "yes",
+          "payment:ep_ipass": "yes",
+          "phone": "+886-4-2452-0407;+886-4-3707-3891",
+          "ref": "015401",
+          "shop": "convenience",
+          "toilets": "no",
+          "website": "https://www.family.com.tw/"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6463425,
+          24.1791792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5219716942",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 5219716942,
+        "name": "OK超商",
+        "tags": {
+          "addr:city": "臺中市",
+          "addr:country": "TW",
+          "addr:district": "西屯區",
+          "addr:full": "40742臺中市西屯區逢甲路16號",
+          "addr:housenumber": "16",
+          "addr:postcode": "40742",
+          "addr:street": "逢甲路",
+          "branch": "台中逢甲店",
+          "brand": "OK超商",
+          "brand:en": "OK mart",
+          "brand:wikidata": "Q10851968",
+          "brand:zh": "OK超商",
+          "name": "OK超商",
+          "name:en": "OK mart",
+          "name:zh": "OK超商",
+          "opening_hours": "24/7",
+          "operator": "來來超商股份有限公司",
+          "phone": "+886-4-3609-9341",
+          "ref": "1245",
+          "shop": "convenience",
+          "website": "http://www.okmart.com.tw/"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6459037,
+          24.1789827
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5219716943",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 5219716943,
+        "name": "innisfree",
+        "tags": {
+          "addr:city": "臺中市",
+          "addr:country": "TW",
+          "addr:district": "西屯區",
+          "addr:floor": "1",
+          "addr:full": "40742臺中市西屯區逢甲路18號1樓",
+          "addr:housenumber": "18",
+          "addr:postcode": "40742",
+          "addr:street": "逢甲路",
+          "branch": "逢甲店",
+          "name": "innisfree",
+          "shop": "chemist"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6458005,
+          24.1789841
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5367615521",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 5367615521,
+        "name": null,
+        "tags": {
+          "shop": "seafood"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6456824,
+          24.1800381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6419233020",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 6419233020,
+        "name": "年青人眼鏡",
+        "tags": {
+          "addr:city": "臺中市",
+          "addr:country": "TW",
+          "addr:district": "西屯區",
+          "addr:floor": "1",
+          "addr:full": "407033臺中市西屯區逢甲路14號1樓",
+          "addr:housenumber": "14",
+          "addr:postcode": "407033",
+          "addr:street": "逢甲路",
+          "branch": "逢甲店",
+          "brand": "年青人眼鏡",
+          "brand:en": "Younman",
+          "brand:wikidata": "Q132360432",
+          "brand:zh": "年青人眼鏡",
+          "name": "年青人眼鏡",
+          "name:en": "Younman",
+          "name:zh": "年青人眼鏡",
+          "opening_hours": "Mo-Su 12:00-22:00",
+          "phone": "+886 4 2452 1829",
+          "shop": "optician"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.64597,
+          24.178976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8807055350",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 8807055350,
+        "name": "大麻粉圓",
+        "tags": {
+          "name": "大麻粉圓",
+          "shop": "pastry"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6455617,
+          24.1789381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8807055351",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 8807055351,
+        "name": "康是美",
+        "tags": {
+          "addr:city": "臺中市",
+          "addr:country": "TW",
+          "addr:district": "西屯區",
+          "addr:full": "407033臺中市西屯區逢甲路28、30號",
+          "addr:housenumber": "28;30",
+          "addr:postcode": "407033",
+          "addr:street": "逢甲路",
+          "branch": "新逢星門市",
+          "brand": "康是美",
+          "brand:en": "COSMED",
+          "brand:wikidata": "Q11063876",
+          "brand:zh": "康是美",
+          "name": "康是美",
+          "name:en": "COSMED",
+          "name:zh": "康是美",
+          "opening_hours": "Mo-Su 11:00-24:00",
+          "operator": "統一生活事業股份有限公司",
+          "phone": "+886 4 2452 4278",
+          "shop": "chemist",
+          "website": "https://www.cosmed.com.tw/"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6454651,
+          24.178943
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8807164246",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 8807164246,
+        "name": "PSGB",
+        "tags": {
+          "name": "PSGB",
+          "shop": "clothes"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6458909,
+          24.1787111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8807164252",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 8807164252,
+        "name": "咱家傻瓜麵",
+        "tags": {
+          "amenity": "restaurant",
+          "name": "咱家傻瓜麵"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6458131,
+          24.1786212
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8807164257",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 8807164257,
+        "name": "Samsung",
+        "tags": {
+          "brand": "Samsung",
+          "brand:wikidata": "Q20718",
+          "name": "Samsung",
+          "shop": "electronics"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6461068,
+          24.1789687
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8807164258",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 8807164258,
+        "name": "18獨享鍋",
+        "tags": {
+          "amenity": "restaurant",
+          "name": "18獨享鍋"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6461665,
+          24.1789668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8807164259",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 8807164259,
+        "name": "Good Old Days",
+        "tags": {
+          "name": "Good Old Days",
+          "shop": "variety_store"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6462289,
+          24.1789579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8807164274",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 8807164274,
+        "name": "50嵐",
+        "tags": {
+          "amenity": "cafe",
+          "brand": "50嵐",
+          "brand:en": "50 Lan",
+          "brand:wikidata": "Q106926258",
+          "brand:zh": "50嵐",
+          "cuisine": "bubble_tea",
+          "name": "50嵐",
+          "name:en": "50 Lan",
+          "name:zh": "50嵐",
+          "shop": "beverages",
+          "takeaway": "yes"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6457856,
+          24.1792678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8807164300",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 8807164300,
+        "name": "碧根逢甲酒店",
+        "tags": {
+          "addr:city": "臺中市",
+          "addr:country": "TW",
+          "addr:district": "西屯區",
+          "addr:full": "407033臺中市西屯區福星路427號1-11樓",
+          "addr:housenumber": "427",
+          "addr:postcode": "407033",
+          "addr:street": "福星路",
+          "name": "碧根逢甲酒店",
+          "name:zh": "碧根逢甲酒店",
+          "phone": "+886 4 2451 5828",
+          "ref:zh": "臺中市旅館014號",
+          "rooms": "130",
+          "tourism": "hotel"
+        },
+        "category": "待分類",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.645341,
+          24.1789583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11813099113",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 11813099113,
+        "name": "裕閔牙醫診所",
+        "tags": {
+          "addr:city": "臺中市",
+          "addr:country": "TW",
+          "addr:district": "西屯區",
+          "addr:floor": "1",
+          "addr:full": "407033臺中市西屯區福星路413號1樓",
+          "addr:housenumber": "413",
+          "addr:postcode": "407033",
+          "addr:street": "福星路",
+          "amenity": "dentist",
+          "healthcare": "dentist",
+          "name": "裕閔牙醫診所",
+          "name:zh": "裕閔牙醫診所",
+          "phone": "+886 4 2451 8897",
+          "ref": "3703270494",
+          "source": "衛生福利部中央健康保險署",
+          "source:date": "2024-09-07"
+        },
+        "category": "醫療",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6452473,
+          24.1794298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12843965605",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 12843965605,
+        "name": "小當家",
+        "tags": {
+          "amenity": "fast_food",
+          "check_date": "2025-05-17",
+          "cuisine": "barbecue;regional",
+          "internet_access": "no",
+          "name": "小當家",
+          "payment:cards": "no",
+          "payment:cash": "yes",
+          "payment:credit_cards": "no",
+          "payment:debit_cards": "no",
+          "takeaway": "only",
+          "wheelchair": "yes"
+        },
+        "category": "商業",
+        "kind": "facility",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM 點位標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T11:44:06.308Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6457237,
+          24.1800198
+        ]
+      }
+    }
+  ]
+}

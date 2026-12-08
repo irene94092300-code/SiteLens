@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="data:,"><title>SiteLens — 建築基地智慧分析系統</title><link rel="stylesheet" href="vendor/leaflet.css"><link rel="stylesheet" href="styles.css"><script defer src="vendor/leaflet.js"></script><script defer src="vendor/osmtogeojson.js"></script><script type="module" src="src/app.js"></script></head>
+<body>
+<header class="top"><div class="brand"><span class="symbol" aria-hidden="true">◎</span> SiteLens</div><span class="product">建築基地智慧分析系統</span><nav aria-label="專案功能"><button disabled>專案管理</button><button disabled>儲存</button><a href="#output">成果輸出</a></nav></header>
+<main>
+<section class="intro"><div><h1>基地分析工作區</h1><p>設定基地中心與分析範圍，檢視周邊空間。</p></div><div class="edition">第四階段 A · 公開地理資料</div></section>
+<div class="workspace">
+<aside class="panel control" aria-label="控制面板">
+<details open><summary>基地設定</summary>
+<form id="site-form"><label>基地名稱<input id="site-name" value="逢甲大學周邊"></label><div class="coords"><label>緯度<input id="lat" type="number" step="any" min="-85" max="85" required></label><label>經度<input id="lng" type="number" step="any" min="-180" max="180" required></label></div><button class="primary" type="submit">更新基地</button></form>
+<button id="pick" type="button" aria-pressed="false">在地圖上選點</button><p id="site-status" class="hint" role="status">使用座標或地圖選點設定基地。</p>
+</details>
+<details><summary>基地邊界</summary>
+<p id="site-mode-text" role="status"></p><p id="boundary-status" class="hint" role="status"></p>
+<label>設計基地名稱<input id="boundary-name" value="設計基地"></label>
+<div class="building-actions">
+<button id="site-draw" type="button">開始繪製基地</button><button id="site-pop" type="button">取消上一頂點</button>
+<button id="site-edit" type="button">編輯基地</button><button id="site-finish" type="button">完成／確認</button><button id="site-cancel" type="button">取消草稿</button>
+<button id="site-undo" type="button">復原上一次修改</button><button id="site-clear" type="button">清除基地</button>
+<button id="site-fit" type="button">移動至基地</button><button id="site-center" type="button">將代表點設為分析中心</button></div>
+<label>匯入基地 GeoJSON<input id="site-file" type="file" accept=".geojson,.json"></label>
+<div id="site-import-choice" hidden><label>選擇一個基地<select id="site-choices"></select></label><button id="site-choose" type="button">匯入所選基地</button></div>
+<label class="check"><input id="site-visible" type="checkbox" checked>顯示基地</label>
+<label class="check"><input id="site-snap" type="checkbox" checked>頂點吸附</label>
+<label>吸附距離（像素）<input id="site-snap-size" type="range" min="3" max="24" value="10"></label>
+<p class="hint">向量吸附僅供設計參考。孔洞與多區塊可匯入、測量及匯出，頂點編輯限無孔洞的單一多邊形。</p>
+<details><summary>基地與標註樣式</summary>
+<label>基地外框<input id="site-ink" type="color" value="#ad7770"></label>
+<label>基地填色<input id="site-fill" type="color" value="#ad7770"></label>
+<label>基地填色不透明度<input id="site-opacity" type="range" min="0" max="100" value="20"></label>
+<label class="check"><input id="site-vertices" type="checkbox" checked>顯示頂點編號</label>
+<label class="check"><input id="site-lengths" type="checkbox" checked>顯示邊長</label>
+<label>文字顏色<input id="site-text" type="color" value="#7a4a40"></label>
+<label>文字大小<input id="site-size" type="range" min="9" max="18" value="11"></label></details>
+<label>GeoJSON 內容<select id="site-export-type"><option value="site">設計基地</option><option value="analysis">分析範圍</option><option value="both">基地與分析範圍</option></select></label>
+<div class="building-actions"><button id="site-export" type="button">匯出基地 GeoJSON</button><button id="site-svg" type="button">匯出輪廓 SVG</button><button id="site-svg-dims" type="button">匯出尺寸 SVG</button></div>
+</details>
+<details open><summary>地址搜尋</summary>
+<form id="place-search"><label>地址或地標<input id="place-query" required maxlength="160" placeholder="例如：逢甲大學"></label><button id="place-search-button" type="submit">搜尋</button></form>
+<p id="place-status" class="hint" role="status"></p><ul id="place-results" class="place-results"></ul>
+<small>地名查詢由 <a href="https://nominatim.org/">Nominatim</a> 提供，資料 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>。</small>
+</details>
+<details open><summary>分析範圍</summary><label>中心點半徑<select id="radius"><option value="100">100 公尺</option><option value="300">300 公尺</option><option value="500" selected>500 公尺</option><option value="800">800 公尺</option><option value="1000">1,000 公尺</option><option value="custom">自訂半徑</option></select></label>
+<form id="custom-form" hidden><label>半徑（公尺）<input id="custom-radius" type="number" min="1" max="100000" step="any" value="500" required></label><button type="submit">套用半徑</button></form>
+<label>分析模式<select id="site-analysis"><option value="circle">中心圓形</option><option value="buffer" disabled>基地邊界緩衝</option></select></label>
+<p id="site-buffer-status" class="hint"></p>
+<details><summary>緩衝樣式</summary><label>緩衝顏色<input id="site-buffer-ink" type="color" value="#829bae"></label><label>緩衝不透明度<input id="site-buffer-opacity" type="range" min="0" max="100" value="8"></label></details>
+<label class="check"><input id="show-circle" type="checkbox" checked>顯示分析範圍</label></details>
+<details open><summary>資料匯入</summary><label>選擇本機 CSV、JSON 或 GeoJSON<input id="data-file" type="file" accept=".csv,.json,.geojson"></label><button id="load-demo" type="button">載入 12 筆模擬資料</button><p id="import-status" class="hint" role="status">資料在瀏覽器內處理。</p></details>
+<details open><summary>取得公開地理資料</summary>
+<label class="check"><input id="osm-buildings" type="checkbox" checked>建築輪廓</label>
+<label class="check"><input id="osm-facilities" type="checkbox" checked>設施點位</label>
+<label class="check"><input id="osm-roads" type="checkbox">道路系統</label>
+<label class="check"><input id="osm-green" type="checkbox">綠地與公共開放空間</label>
+<label>Overpass 端點<select id="osm-provider"><option value="asia">Dresel 亞洲</option><option value="primary">overpass-api.de（一次性測試）</option><option value="alternate">Private.coffee</option></select></label>
+<p class="hint">座標與半徑會送往所選服務。<a href="https://overpass.private.coffee/#privacy-policy">Private.coffee 隱私政策</a></p>
+<label>地圖顯示方式<select id="osm-display-mode"><option value="merge">疊加匯入資料與公開資料</option><option value="replace">地圖只顯示公開資料</option></select></label>
+<small>API 查詢上限 1,000 公尺。地圖顯示方式不影響匯入資料或其統計。</small>
+<div><button id="osm-start" class="primary" type="button">開始分析</button> <button id="osm-cancel" type="button" disabled>取消</button></div>
+<p id="osm-status" class="hint" role="status">尚未分析。</p>
+<button id="load-osm-snapshot" type="button">載入真實基地示範資料</button>
+<label class="check"><input id="show-osm-buildings" type="checkbox" checked>顯示建築圖層</label>
+<label class="check"><input id="show-osm-points" type="checkbox" checked>顯示 OSM 設施點</label>
+<label>匯入建築 GeoJSON<input id="building-file" type="file" accept=".geojson,.json"></label>
+</details>
+<details open><summary>底圖與分析模式</summary>
+<label>底圖<select id="b2-basemap"><option value="street">一般街道</option><option value="gray">灰階地圖</option><option value="simple">簡約建築底圖</option><option value="none">無底圖</option></select></label>
+<label>單一分析<select id="b2-solo"><option value="buildings">都市機能</option><option value="roads">道路層級</option><option value="traffic">交通節點</option><option value="green">綠地與公共開放空間</option><option value="figure">灰階建築虛實</option><option value="range">距離與生活圈</option></select></label>
+<button id="b2-only" type="button">只顯示此分析</button><button id="b2-restore" type="button">恢復原本圖層配置</button>
+<p id="b2-solo-status" class="hint" role="status"></p><button id="b2-settings-export" type="button">下載圖層設定 JSON</button>
+</details><div id="b2-controls" class="panel"></div>
+<details open><summary>建築分析與編輯</summary>
+<label class="check"><input id="be-mode" type="checkbox">建築編輯模式</label>
+<label class="check"><input id="be-figure" type="checkbox">灰階建築虛實</label>
+<p class="hint">虛實圖使用已載入的建築輪廓，資料缺漏可能形成空白。</p>
+<details><summary>虛實樣式</summary>
+<label>背景<input id="be-figure-bg" type="color" value="#f4f2ec"></label>
+<label>建築填色<input id="be-figure-ink" type="color" value="#858984"></label>
+<label>建築不透明度<input id="be-figure-opacity" type="range" min="0" max="100" value="85"></label></details>
+<details><summary>分類樣式</summary><p class="hint">各類依序設定顯示、填色、不透明度及外框。統計以載入建築計算。</p><div id="be-styles"></div></details>
+<button id="be-reset" type="button">恢復預設建築樣式</button>
+</details>
+<details><summary>設施圖層</summary>
+<p class="hint">顯示開關只控制地圖。統計與下載採用分析範圍內全部有效點位。</p>
+<form id="layer-settings">
+<label class="check"><input id="show-names" type="checkbox">顯示設施名稱</label>
+<label>標記大小<input id="marker-size" type="range" min="3" max="14" value="6"></label>
+<p class="hint">分類、顏色及不透明度</p><div id="category-layers"></div>
+<button id="reset-layers" type="button">恢復預設圖面設定</button>
+</form></details>
+<details><summary>分析模組</summary><ul class="pending"><li>都市機能</li><li>交通與道路</li><li>綠地與公共開放空間</li><li>距離與生活圈</li><li>建築高度與量體</li><li>自然環境</li></ul></details>
+</aside>
+<section class="map-sheet" aria-label="基地地圖"><div class="map-head"><div><h2 id="map-title">逢甲大學周邊</h2><p id="map-meta"></p><p id="be-map-mode"></p></div><button id="center" type="button">回到基地</button></div>
+<div class="map-frame"><div id="map" aria-label="互動式基地地圖"></div><span class="north" aria-label="地圖上方為北">↑<br>北</span><p id="tile-status" role="status" hidden></p></div>
+<details class="b2-map-legend"><summary>分析圖例</summary><div id="b2-legend"></div><p id="b2-coverage" class="hint"></p></details><div id="env-canvas" hidden aria-label="3D 建築模型"></div><div class="map-notices"><p id="building-source" role="status">目前尚未載入可分析的建築向量資料，底圖上的建築無法直接查詢資訊。</p><p id="facility-source">尚未匯入本機設施點位。</p></div><div class="map-foot"><span><i class="dot"></i>基地中心</span><span><i class="ring"></i>分析範圍</span><span><i class="dot osm-point"></i>OSM 設施點位</span><span><i class="ring osm-building"></i>可查詢建築輪廓</span><span class="source">底圖 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></span></div></section>
+<aside class="panel analysis" aria-label="分析面板">
+<details open><summary>高度與環境</summary>
+<label class="check"><input type="checkbox" id="env-height">建築高度色階</label>
+<p id="env-stats" class="hint"></p><div id="env-bars"></div>
+<details><summary>高度圖例樣式</summary><div id="env-colors"></div>
+<label>不透明度<input type="range" id="env-opacity" min="0" max="100" value="78"></label>
+<button type="button" id="env-reset-colors">恢復預設配色</button></details>
+<section class="env-guide" aria-label="未知高度快速設定">
+<strong>未知高度快速設定</strong>
+<label class="check"><input type="checkbox" id="env-assume">只為未知高度建築啟用示意高度</label>
+<label>示意設定方式<select id="env-assumption-mode"><option value="direct">直接輸入示意高度</option><option value="levels">示意樓層 × 每層高度</option></select></label>
+<label id="env-assumed-direct">示意高度（m）<input type="number" id="env-assumed" min="0.1" max="1000" step="any" placeholder="例如 9"></label>
+<div id="env-assumed-levels" class="coords" hidden><label>示意樓層<input type="number" id="env-demo-levels" min="1" step="1" placeholder="例如 3"></label><label>每層高度（m）<input type="number" id="env-demo-floor" min="0.01" step="any" placeholder="例如 3.2"></label></div>
+<p id="env-assumption-status" class="hint" role="status"></p><button type="button" id="env-clear-assumption">清除示意設定</button>
+<button type="button" id="env-pick-levels">選取有樓層但缺高度的建築</button>
+<p class="hint">若已有實際樓層，可用此按鈕進入建築批次編輯，填入每層高度並確認推估。</p>
+<p class="hint">公開建築高度及樓層資料可能不完整。示意高度僅供初步量體及陰影模擬，不代表實際建築高度。</p>
+</section>
+<details id="env-solar-panel" open><summary>日照與陰影</summary>
+<p class="hint">載入建築 → 確認高度或啟用示意 → 切換 3D → 勾選陰影 → 調整日期與時間。</p>
+<p id="env-ready" class="hint" role="status"></p>
+<p id="env-coverage" class="hint"></p>
+<button type="button" id="env-open">切換至 3D</button><p id="env-view-status" class="hint" role="status"></p>
+<div id="env-cameras" hidden><button type="button" id="env-reset-view">重設斜上方視角</button> <button type="button" id="env-top-view">俯視</button> <button type="button" id="env-shot">下載目前視角 PNG</button><p id="env-shot-status" role="status" class="hint"></p><label>3D 顯示<select id="env-style"><option value="white">建築白模</option><option value="height">高度色階</option></select></label></div>
+<label class="check"><input type="checkbox" id="env-shadow">顯示建築陰影</label>
+<label>日期<input type="date" id="env-date"></label><label>時間<input type="time" id="env-time" value="10:00"></label>
+<div class="building-actions"><button type="button" id="env-morning">09:00</button><button type="button" id="env-noon">12:00</button><button type="button" id="env-afternoon">15:00</button></div>
+<label>時間滑桿<input type="range" id="env-slider" min="0" max="1410" step="30" value="600"></label>
+<label>UTC 時差（臺灣 +8）<input type="number" id="env-zone" min="-12" max="14" step="0.25" value="8"></label>
+<div class="building-actions"><button type="button" id="env-spring">春分附近</button><button type="button" id="env-summer">夏至附近</button><button type="button" id="env-winter">冬至附近</button></div>
+<label class="check"><input type="checkbox" id="env-direction">顯示太陽方向</label>
+<p id="env-sun" class="hint"></p>
+</details>
+<p id="env-detail" class="hint" role="status"></p>
+<p class="hint">本模擬使用簡化建築量體、平坦地面及目前取得的建築高度資料，供初步設計參考，非專業日照法規或環境性能分析。</p>
+<button type="button" id="env-save">下載高度與場景設定 JSON</button>
+</details>
+<details open id="quant-panel"><summary>空間定量分析</summary>
+<label>統計區域<select id="quant-region"><option value="full">完整分析範圍</option><option value="site">設計基地內部</option><option value="around">周邊環境</option></select></label>
+<label>統計工作區<select id="quant-section"><option value="overview">總覽</option><option value="buildings">建築</option><option value="roads">道路與交通</option><option value="green">綠地與公共開放空間</option><option value="distance">距離與生活圈</option><option value="direction">八方位</option><option value="quality">資料完整度</option><option value="summary">智慧摘要</option></select></label>
+<details><summary>距離、方位與摘要選項</summary>
+<label>最近設施排序基準<select id="quant-distance"><option value="center">分析中心</option><option value="site">基地最短距離</option></select></label>
+<label>距離比較<select id="quant-interval"><option value="total">累計</option><option value="band">獨立區間</option></select></label>
+<label>圖表指標<select id="quant-metric"><option value="facilities">設施筆數</option><option value="building">建築覆蓋率</option><option value="green">綠地覆蓋率</option><option value="roads">道路網密度</option><option value="commercial">商業設施</option><option value="residential">住宅建築占地</option><option value="schools">教育設施</option></select></label>
+<label class="check"><input type="checkbox" id="quant-directions">顯示八方位圖層</label>
+<label>摘要內容<select id="quant-summary-kind"><option value="all">完整分析摘要</option><option value="site">設計基地內部</option><option value="around">周邊環境</option><option value="buildings">建築機能</option><option value="roads">道路交通</option><option value="green">綠地與開放空間</option><option value="direction">八方位</option><option value="distance">距離與生活圈</option><option value="quality">資料完整度</option></select></label>
+<label class="check"><input type="checkbox" id="quant-design" checked>顯示設計觀察</label><label class="check"><input type="checkbox" id="quant-survey" checked>顯示現地調查建議</label>
+</details>
+<p id="quant-status" class="hint" role="status"></p><button type="button" id="quant-cancel" disabled>取消計算</button> <button type="button" id="quant-clear">清除地圖高亮</button>
+<div id="quant-content"></div>
+<details><summary>匯出定量成果</summary>
+<label>輸出內容<select id="quant-export-kind"><option value="totals">基地及周邊 CSV</option><option value="building-count">建築棟數 CSV</option><option value="building-area">建築面積 CSV</option><option value="green">綠地 CSV</option><option value="roads">道路 CSV</option><option value="nearest">最近設施 CSV</option><option value="total">累計距離 CSV</option><option value="band">獨立距離 CSV</option><option value="directions">八方位 CSV</option><option value="quality">資料完整度 CSV</option><option value="json">完整分析 JSON</option><option value="text">智慧摘要文字</option></select></label>
+<button type="button" id="quant-export" disabled>下載定量成果</button></details>
+</details>
+<details open><summary>基地基本資訊</summary><p id="site-measures" class="hint"></p><button id="site-copy" type="button">複製基地資訊</button>
+<details><summary>各段邊長</summary><ul id="site-edges"></ul></details>
+<p class="hint">本基地邊界由使用者繪製或匯入，測量結果僅供設計及環境分析參考，不等同正式地籍測量成果。</p>
+</details>
+<details open><summary>建築統計與調查</summary>
+<p id="be-summary" class="hint"></p><ul id="be-legend" class="building-legend"></ul>
+<form id="be-form" hidden>
+<p id="be-selection" role="status"></p>
+<div class="building-actions"><button id="be-select-all" type="button">選取範圍內建築</button><button id="be-select-unknown" type="button">選取未知機能</button><button id="be-clear" type="button">取消全部選取</button></div>
+<label>按分類選取<select id="be-select-category"></select></label><button id="be-select-group" type="button">選取此分類</button>
+<label>新機能<select id="be-category"><option value="">沿用目前機能</option></select></label>
+<label>人工樓層數<input id="be-levels" type="number" min="1" step="1"></label>
+<label>人工高度（公尺）<input id="be-height" type="number" min="0.01" step="any"></label>
+<label class="check"><input id="be-estimate" type="checkbox">依已知樓層推估</label>
+<label>假設每層高度（公尺）<input id="be-floor-height" type="number" min="0.01" step="any" placeholder="由你輸入"></label>
+<label>調查來源<input id="be-source" maxlength="240"></label>
+<label>調查備註<textarea id="be-note" rows="2" maxlength="1000"></textarea></label>
+<div class="building-actions"><button id="be-apply" class="primary">確認套用</button><button id="be-cancel" type="button">取消修改</button><button id="be-clear-height" type="button">清除樓層及高度修正</button><button id="be-restore" type="button">恢復原始資料</button></div>
+</form>
+<div class="building-actions"><button id="be-undo" type="button">復原上次修改</button><button id="be-export" type="button">匯出調查 JSON</button><button id="be-export-data" type="button">匯出建築 GeoJSON</button></div>
+<label>匯入調查 JSON<input id="be-import" type="file" accept=".json"></label>
+<p id="be-status" class="hint" role="status"></p>
+<details><summary>修改紀錄</summary><p id="be-history" class="hint"></p></details>
+</details>
+<details id="osm-source-info" open hidden><summary>公開地理資料</summary><p id="osm-source-detail" class="hint"></p><p id="b2-counts" class="hint"></p><p class="hint">道路分類依 OSM 功能層級，與臺灣法定道路分類口徑有別。線寬僅供辨識。</p><p id="building-use-counts" class="hint"></p><p class="hint">資料 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>，依 <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a> 授權。公開資料可能缺漏、更新不同步或分類不完整。正式地籍資料、現地調查及專業測量需另行取得。</p></details>
+<details open><summary>匯入資料分析概況</summary><p id="data-hint" class="hint">匯入資料後顯示分析結果。</p><dl><div><dt>範圍內設施</dt><dd id="total-count">—</dd></div><div><dt>最近設施</dt><dd id="nearest">—</dd></div></dl></details>
+<details open><summary>類別與設施占比</summary><div id="donut" class="donut" hidden aria-hidden="true"><div><strong id="donut-total"></strong><span>有效設施</span></div></div><p id="empty-categories" class="hint" hidden>範圍內無有效點位。</p><ul id="category-counts" class="category-counts"></ul></details>
+<details open><summary>各類設施數量</summary>
+<label>排序<select id="bar-sort"><option value="count">數量由多至少</option><option value="category">依分類順序</option></select></label>
+<p id="empty-bars" class="hint">目前無可繪製的範圍內點位。</p><ul id="category-bars" class="chart-bars"></ul></details>
+<details open><summary>分析半徑比較</summary><p class="hint">同一基地，各半徑內累計設施筆數。</p>
+<p id="empty-radii" class="hint">目前無有效資料。</p><ul id="radius-bars" class="chart-bars"></ul></details>
+<details open><summary>基地分析摘要</summary><p class="hint" id="summary">匯入資料後顯示摘要。</p><button id="copy-summary" type="button" disabled>複製摘要</button><p id="copy-status" class="hint" role="status"></p></details>
+</aside>
+</div>
+<section class="data panel">
+<div><h2>資料與來源</h2><p>查看匯入紀錄、清洗結果與設施距離。</p></div>
+<div><strong>模擬測試資料</strong><p>12 筆虛構設施。</p><div class="downloads"><a download href="data/demo.csv">CSV</a><a download href="data/demo.json">JSON</a><a download href="data/demo.geojson">GeoJSON</a></div></div>
+<details class="data-section" id="data-report" open hidden><summary>清洗結果與原始資料</summary><p id="import-result"></p>
+<div class="table-scroll" tabindex="0" aria-label="清洗結果表"><table><thead><tr><th>紀錄</th><th>名稱</th><th>原始類型</th><th>分類</th><th>處理結果</th><th>來源</th><th>原始欄位</th></tr></thead><tbody id="data-rows"></tbody></table></div></details>
+<details class="data-section" id="distance-report" open hidden><summary>範圍內設施距離</summary><p id="empty-distances" hidden>範圍內無有效點位。</p>
+<div class="table-scroll" tabindex="0" aria-label="設施距離表"><table><thead><tr><th>名稱</th><th>分類</th><th>距基地中心</th></tr></thead><tbody id="distance-rows"></tbody></table></div></details>
+</section>
+<section class="data panel" id="output" aria-labelledby="output-title">
+<h2 id="output-title">成果輸出</h2>
+<div class="output-grid">
+<section><h3>分析圖</h3>
+<label>分析圖類型<select id="output-map"></select></label>
+<label>圖面內容<select id="output-content"><option value="full">完整圖面（含圖例與比例尺）</option><option value="layers">純向量圖層（透明背景）</option></select></label>
+<label>PNG 長邊<select id="output-size"><option value="1600">一般 · 1600 px</option><option value="3000">高解析度 · 3000 px</option></select></label>
+<div class="building-actions"><button type="button" id="output-png">匯出 PNG</button><button type="button" id="output-svg">匯出 SVG</button></div>
+<p class="hint">外部底圖可能受到匯出限制，本次將使用簡約向量底圖。</p>
+</section>
+<section><h3>3D 圖片</h3><button type="button" id="output-3d">下載目前視角 PNG</button>
+<p class="hint">先在日照與陰影面板切換至 3D。</p>
+<h3>統計資料</h3><button type="button" id="output-xlsx">下載 Excel 工作簿</button>
+<p><a href="#exports">設施 CSV／JSON／GeoJSON</a> · <a href="#quant-export-kind">定量 CSV／JSON／智慧摘要</a></p>
+</section>
+</div>
+<section class="output-board"><h3>A3 成果圖板</h3>
+<div class="output-grid">
+<label>圖板基地名稱<input id="board-name" placeholder="留空時使用目前基地名稱" maxlength="70"></label>
+<label>紙張方向<select id="board-layout"><option value="landscape">A3 橫式</option><option value="portrait">A3 直式</option></select></label>
+<label>統計範圍<select id="board-region"></select></label>
+<label>PNG 像素密度<select id="board-dpi"><option value="150">一般 · 約 150 dpi 像素</option><option value="300">高解析度 · 約 300 dpi 像素</option></select></label>
+<fieldset id="board-maps"><legend>分析圖（最多 6 張）</legend></fieldset>
+<fieldset id="board-stats"><legend>統計內容</legend></fieldset>
+</div>
+<div class="building-actions"><button type="button" id="board-preview">更新預覽</button><button type="button" id="board-png">下載 A3 PNG</button><button type="button" id="board-svg">下載 A3 SVG</button></div>
+</section>
+<p id="output-status" class="hint" role="status"></p>
+<img id="board-preview-image" alt="A3 成果圖板預覽" hidden>
+</section>
+<section class="data panel" id="exports"><div><h2>成果下載</h2><p>匯入資料後，可下載目前基地的分析成果。</p></div>
+<form id="export-form"><label>檔案內容<select id="export-format">
+<option value="cleaned">清洗後的 CSV</option><option value="range">範圍內設施 CSV</option><option value="categories">類別統計 CSV</option><option value="report">錯誤及清洗紀錄 CSV</option><option value="project">分析專案 JSON</option><option value="geo">範圍內設施 GeoJSON</option>
+</select></label><button id="export-button" type="submit" disabled>下載檔案</button></form></section>
+</main></body></html>

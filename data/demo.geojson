@@ -1,0 +1,221 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "SIM-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6468,
+          24.1801
+        ]
+      },
+      "properties": {
+        "id": "SIM-01",
+        "name": "模擬住宅甲",
+        "category": "住宅",
+        "source": "SiteLens 教學模擬，非現地調查",
+        "is_simulated": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SIM-02",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.647,
+          24.1839
+        ]
+      },
+      "properties": {
+        "id": "SIM-02",
+        "name": "模擬住宅乙",
+        "category": "住宅",
+        "source": "SiteLens 教學模擬，非現地調查",
+        "is_simulated": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SIM-03",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6474,
+          24.1788
+        ]
+      },
+      "properties": {
+        "id": "SIM-03",
+        "name": "模擬市集甲",
+        "category": "商業",
+        "source": "SiteLens 教學模擬，非現地調查",
+        "is_simulated": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SIM-04",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.645,
+          24.1774
+        ]
+      },
+      "properties": {
+        "id": "SIM-04",
+        "name": "模擬商店乙",
+        "category": "商業",
+        "source": "SiteLens 教學模擬，非現地調查",
+        "is_simulated": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SIM-05",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6448,
+          24.1791
+        ]
+      },
+      "properties": {
+        "id": "SIM-05",
+        "name": "模擬學習中心甲",
+        "category": "教育",
+        "source": "SiteLens 教學模擬，非現地調查",
+        "is_simulated": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SIM-06",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6475,
+          24.1811
+        ]
+      },
+      "properties": {
+        "id": "SIM-06",
+        "name": "模擬公車站甲",
+        "category": "交通",
+        "source": "SiteLens 教學模擬，非現地調查",
+        "is_simulated": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SIM-07",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.649,
+          24.1759
+        ]
+      },
+      "properties": {
+        "id": "SIM-07",
+        "name": "模擬停車場乙",
+        "category": "交通",
+        "source": "SiteLens 教學模擬，非現地調查",
+        "is_simulated": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SIM-08",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6442,
+          24.1815
+        ]
+      },
+      "properties": {
+        "id": "SIM-08",
+        "name": "模擬公園甲",
+        "category": "綠地",
+        "source": "SiteLens 教學模擬，非現地調查",
+        "is_simulated": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SIM-09",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6441,
+          24.1859
+        ]
+      },
+      "properties": {
+        "id": "SIM-09",
+        "name": "模擬綠地乙",
+        "category": "綠地",
+        "source": "SiteLens 教學模擬，非現地調查",
+        "is_simulated": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SIM-10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6486,
+          24.1786
+        ]
+      },
+      "properties": {
+        "id": "SIM-10",
+        "name": "模擬診所甲",
+        "category": "醫療",
+        "source": "SiteLens 教學模擬，非現地調查",
+        "is_simulated": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SIM-11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6438,
+          24.1805
+        ]
+      },
+      "properties": {
+        "id": "SIM-11",
+        "name": "模擬服務站甲",
+        "category": "公共設施",
+        "source": "SiteLens 教學模擬，非現地調查",
+        "is_simulated": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SIM-12",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6445,
+          24.1736
+        ]
+      },
+      "properties": {
+        "id": "SIM-12",
+        "name": "模擬服務站乙",
+        "category": "公共設施",
+        "source": "SiteLens 教學模擬，非現地調查",
+        "is_simulated": true
+      }
+    }
+  ]
+}

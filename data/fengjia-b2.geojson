@@ -1,0 +1,1582 @@
+{
+  "type": "FeatureCollection",
+  "attribution": "© OpenStreetMap contributors",
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "query": {
+    "name": "逢甲大學周邊",
+    "lat": 24.1794,
+    "lng": 120.6461,
+    "radius": 100
+  },
+  "sources": {
+    "roads": {
+      "query": {
+        "name": "逢甲大學周邊",
+        "lat": 24.1794,
+        "lng": 120.6461,
+        "radius": 100,
+        "provider": "asia",
+        "roads": true
+      },
+      "fetched_at": "2026-12-07T12:32:15.494Z",
+      "osm_data_timestamp": "2026-12-06T21:21:20Z",
+      "partial": false,
+      "count": 27
+    },
+    "green": {
+      "query": {
+        "name": "逢甲大學周邊",
+        "lat": 24.1794,
+        "lng": 120.6461,
+        "radius": 100,
+        "provider": "asia",
+        "green": true
+      },
+      "fetched_at": "2026-12-07T12:32:22.488Z",
+      "osm_data_timestamp": "2026-12-06T21:21:20Z",
+      "partial": false,
+      "count": 1
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/117611287",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 117611287,
+        "name": null,
+        "tags": {
+          "highway": "pedestrian"
+        },
+        "category": "人行步道",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "pedestrian",
+        "classification_basis": "OSM highway=pedestrian",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.6483453,
+            24.1796207
+          ],
+          [
+            120.6473625,
+            24.179594
+          ],
+          [
+            120.6468563,
+            24.1795827
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/203686606",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 203686606,
+        "name": "逢甲路20巷",
+        "tags": {
+          "alt_name": "便當街",
+          "highway": "service",
+          "name": "逢甲路20巷"
+        },
+        "category": "住宅道路及巷弄",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "service",
+        "classification_basis": "OSM highway=service",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.6456862,
+            24.1804859
+          ],
+          [
+            120.6457005,
+            24.1799416
+          ],
+          [
+            120.6457254,
+            24.1793843
+          ],
+          [
+            120.6457261,
+            24.1788976
+          ],
+          [
+            120.6457324,
+            24.1788202
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/203686615",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 203686615,
+        "name": "逢甲路20巷28弄",
+        "tags": {
+          "highway": "service",
+          "name": "逢甲路20巷28弄"
+        },
+        "category": "住宅道路及巷弄",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "service",
+        "classification_basis": "OSM highway=service",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.6457005,
+            24.1799416
+          ],
+          [
+            120.6464535,
+            24.1799495
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/203985323",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 203985323,
+        "name": "逢甲路20巷10弄",
+        "tags": {
+          "highway": "service",
+          "name": "逢甲路20巷10弄"
+        },
+        "category": "住宅道路及巷弄",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "service",
+        "classification_basis": "OSM highway=service",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.6461518,
+            24.1793913
+          ],
+          [
+            120.6457254,
+            24.1793843
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/203985325",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 203985325,
+        "name": "逢甲路19巷",
+        "tags": {
+          "highway": "service",
+          "name": "逢甲路19巷"
+        },
+        "category": "住宅道路及巷弄",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "service",
+        "classification_basis": "OSM highway=service",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.6457344,
+            24.1779018
+          ],
+          [
+            120.645754,
+            24.1780688
+          ],
+          [
+            120.645732,
+            24.1787483
+          ],
+          [
+            120.6457324,
+            24.1788202
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/314203283",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 314203283,
+        "name": "文華路",
+        "tags": {
+          "alt_name": "便當街",
+          "highway": "service",
+          "maxspeed": "30",
+          "name": "文華路",
+          "name:en": "Wenhua Road",
+          "name:zh": "文華路",
+          "oneway": "no"
+        },
+        "category": "住宅道路及巷弄",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "service",
+        "classification_basis": "OSM highway=service",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.6464841,
+            24.1788258
+          ],
+          [
+            120.6464699,
+            24.1789349
+          ],
+          [
+            120.6464535,
+            24.1799495
+          ],
+          [
+            120.6464255,
+            24.1805174
+          ],
+          [
+            120.6464219,
+            24.1807004
+          ],
+          [
+            120.6463845,
+            24.1807288
+          ],
+          [
+            120.6463703,
+            24.1811322
+          ],
+          [
+            120.6463599,
+            24.1812646
+          ],
+          [
+            120.6463201,
+            24.1817684
+          ],
+          [
+            120.6463265,
+            24.1819206
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/314203284",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 314203284,
+        "name": "文華路",
+        "tags": {
+          "highway": "residential",
+          "name": "文華路",
+          "name:en": "Wenhua Road",
+          "name:zh": "文華路",
+          "oneway": "no",
+          "service": "alley",
+          "width": "4"
+        },
+        "category": "住宅道路及巷弄",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "residential",
+        "classification_basis": "OSM highway=residential",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.6454787,
+            24.1759022
+          ],
+          [
+            120.6456361,
+            24.176042
+          ],
+          [
+            120.6458124,
+            24.1761474
+          ],
+          [
+            120.6459988,
+            24.1762299
+          ],
+          [
+            120.6462139,
+            24.1763396
+          ],
+          [
+            120.6465296,
+            24.1765603
+          ],
+          [
+            120.6465521,
+            24.1765784
+          ],
+          [
+            120.6465722,
+            24.176601
+          ],
+          [
+            120.646604,
+            24.1766485
+          ],
+          [
+            120.6466253,
+            24.1767073
+          ],
+          [
+            120.6466192,
+            24.1768972
+          ],
+          [
+            120.6466208,
+            24.1772031
+          ],
+          [
+            120.6466141,
+            24.1774235
+          ],
+          [
+            120.6466007,
+            24.1775482
+          ],
+          [
+            120.64657,
+            24.178003
+          ],
+          [
+            120.6465321,
+            24.1780984
+          ],
+          [
+            120.6465117,
+            24.1781844
+          ],
+          [
+            120.6465121,
+            24.178288
+          ],
+          [
+            120.6464824,
+            24.17866
+          ],
+          [
+            120.646484,
+            24.1786927
+          ],
+          [
+            120.6464841,
+            24.1788258
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/314203288",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 314203288,
+        "name": "逢甲路",
+        "tags": {
+          "bicycle": "yes",
+          "highway": "residential",
+          "maxspeed": "25",
+          "name": "逢甲路",
+          "name:en": "Fengjia Road",
+          "name:zh": "逢甲路",
+          "oneway": "no",
+          "width": "8"
+        },
+        "category": "住宅道路及巷弄",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "residential",
+        "classification_basis": "OSM highway=residential",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.6451071,
+            24.1788253
+          ],
+          [
+            120.6452339,
+            24.1788264
+          ],
+          [
+            120.6453455,
+            24.1788218
+          ],
+          [
+            120.6456649,
+            24.1788205
+          ],
+          [
+            120.6457324,
+            24.1788202
+          ],
+          [
+            120.6458116,
+            24.178821
+          ],
+          [
+            120.6464081,
+            24.1788274
+          ],
+          [
+            120.6464841,
+            24.1788258
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/406419334",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 406419334,
+        "name": null,
+        "tags": {
+          "foot": "yes",
+          "highway": "pedestrian",
+          "oneway": "no"
+        },
+        "category": "人行步道",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "pedestrian",
+        "classification_basis": "OSM highway=pedestrian",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.6466385,
+            24.1789471
+          ],
+          [
+            120.6472256,
+            24.1789585
+          ],
+          [
+            120.6473652,
+            24.1789612
+          ],
+          [
+            120.647377,
+            24.1789664
+          ],
+          [
+            120.647565,
+            24.1789654
+          ],
+          [
+            120.6481085,
+            24.1789943
+          ],
+          [
+            120.648381,
+            24.1790088
+          ],
+          [
+            120.6484228,
+            24.179011
+          ],
+          [
+            120.6483453,
+            24.1796207
+          ],
+          [
+            120.6483247,
+            24.1799138
+          ],
+          [
+            120.6483232,
+            24.1799351
+          ],
+          [
+            120.6483017,
+            24.1799348
+          ],
+          [
+            120.6477022,
+            24.1799253
+          ],
+          [
+            120.6473498,
+            24.1799197
+          ],
+          [
+            120.6466358,
+            24.1799065
+          ],
+          [
+            120.6466093,
+            24.179905
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/406419335",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 406419335,
+        "name": null,
+        "tags": {
+          "highway": "pedestrian"
+        },
+        "category": "人行步道",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "pedestrian",
+        "classification_basis": "OSM highway=pedestrian",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.6466613,
+            24.1787253
+          ],
+          [
+            120.6467174,
+            24.1787278
+          ],
+          [
+            120.6473789,
+            24.1787368
+          ],
+          [
+            120.6475142,
+            24.178744
+          ],
+          [
+            120.6479106,
+            24.1787394
+          ],
+          [
+            120.647943,
+            24.1787698
+          ],
+          [
+            120.6480061,
+            24.1787342
+          ],
+          [
+            120.648113,
+            24.1787349
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/553474397",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 553474397,
+        "name": null,
+        "tags": {
+          "crossing": "zebra",
+          "footway": "crossing",
+          "highway": "footway"
+        },
+        "category": "人行步道",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "footway",
+        "classification_basis": "OSM highway=footway",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.64599,
+            24.1780791
+          ],
+          [
+            120.6459834,
+            24.1781801
+          ],
+          [
+            120.646141,
+            24.1783386
+          ],
+          [
+            120.6460451,
+            24.1784285
+          ],
+          [
+            120.646019,
+            24.1784542
+          ],
+          [
+            120.646082,
+            24.1785429
+          ],
+          [
+            120.6461122,
+            24.1786628
+          ],
+          [
+            120.6461127,
+            24.178774
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/772937209",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 772937209,
+        "name": null,
+        "tags": {
+          "access": "permit",
+          "highway": "service",
+          "surface": "asphalt"
+        },
+        "category": "住宅道路及巷弄",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "service",
+        "classification_basis": "OSM highway=service",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.6465961,
+            24.1807528
+          ],
+          [
+            120.6465966,
+            24.1807321
+          ],
+          [
+            120.6466093,
+            24.179905
+          ],
+          [
+            120.6466385,
+            24.1789471
+          ],
+          [
+            120.6466457,
+            24.1788831
+          ],
+          [
+            120.6466594,
+            24.1788352
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/772937210",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 772937210,
+        "name": null,
+        "tags": {
+          "highway": "pedestrian"
+        },
+        "category": "人行步道",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "pedestrian",
+        "classification_basis": "OSM highway=pedestrian",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.6466358,
+            24.1799065
+          ],
+          [
+            120.646619,
+            24.1807322
+          ],
+          [
+            120.6466129,
+            24.180972
+          ],
+          [
+            120.6466114,
+            24.1812098
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/878839850",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 878839850,
+        "name": null,
+        "tags": {
+          "crossing:markings": "zebra",
+          "footway": "crossing",
+          "highway": "footway"
+        },
+        "category": "人行步道",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "footway",
+        "classification_basis": "OSM highway=footway",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.6465257,
+            24.1789383
+          ],
+          [
+            120.6464699,
+            24.1789349
+          ],
+          [
+            120.6464299,
+            24.1789345
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/951475852",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 951475852,
+        "name": null,
+        "tags": {
+          "access": "private",
+          "highway": "footway"
+        },
+        "category": "人行步道",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "footway",
+        "classification_basis": "OSM highway=footway",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.6466457,
+            24.1788831
+          ],
+          [
+            120.6465293,
+            24.1788752
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/951475853",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 951475853,
+        "name": null,
+        "tags": {
+          "highway": "footway"
+        },
+        "category": "人行步道",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "footway",
+        "classification_basis": "OSM highway=footway",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.6464299,
+            24.1789345
+          ],
+          [
+            120.6464066,
+            24.1788923
+          ],
+          [
+            120.645809,
+            24.1788827
+          ],
+          [
+            120.6457717,
+            24.1788972
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/951475854",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 951475854,
+        "name": null,
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        },
+        "category": "人行步道",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "footway",
+        "classification_basis": "OSM highway=footway",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.6464422,
+            24.1786937
+          ],
+          [
+            120.6464092,
+            24.1787758
+          ],
+          [
+            120.6461127,
+            24.178774
+          ],
+          [
+            120.6458139,
+            24.1787686
+          ],
+          [
+            120.6457759,
+            24.1787486
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1408187533",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1408187533,
+        "name": null,
+        "tags": {
+          "access": "permit",
+          "bicycle": "permit",
+          "foot": "yes",
+          "highway": "service",
+          "horse": "permit",
+          "motor_vehicle": "permit",
+          "surface": "asphalt"
+        },
+        "category": "住宅道路及巷弄",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "service",
+        "classification_basis": "OSM highway=service",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.6464841,
+            24.1788258
+          ],
+          [
+            120.6465614,
+            24.1788149
+          ],
+          [
+            120.6466036,
+            24.1788264
+          ],
+          [
+            120.6466594,
+            24.1788352
+          ],
+          [
+            120.646661,
+            24.1787382
+          ],
+          [
+            120.6466613,
+            24.1787253
+          ],
+          [
+            120.6466466,
+            24.1786344
+          ],
+          [
+            120.6466496,
+            24.1785235
+          ],
+          [
+            120.6466327,
+            24.1784258
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1482952126",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1482952126,
+        "name": null,
+        "tags": {
+          "crossing:markings": "zebra",
+          "footway": "crossing",
+          "highway": "footway"
+        },
+        "category": "人行步道",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "footway",
+        "classification_basis": "OSM highway=footway",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.6464066,
+            24.1788923
+          ],
+          [
+            120.6464081,
+            24.1788274
+          ],
+          [
+            120.6464092,
+            24.1787758
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1551444129",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1551444129,
+        "name": null,
+        "tags": {
+          "crossing": "marked",
+          "footway": "crossing",
+          "highway": "footway"
+        },
+        "category": "人行步道",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "footway",
+        "classification_basis": "OSM highway=footway",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.6456649,
+            24.1788783
+          ],
+          [
+            120.6456649,
+            24.1788205
+          ],
+          [
+            120.6456649,
+            24.178771
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1551444130",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1551444130,
+        "name": null,
+        "tags": {
+          "crossing": "marked",
+          "footway": "crossing",
+          "highway": "footway"
+        },
+        "category": "人行步道",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "footway",
+        "classification_basis": "OSM highway=footway",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.645809,
+            24.1788827
+          ],
+          [
+            120.6458116,
+            24.178821
+          ],
+          [
+            120.6458139,
+            24.1787686
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1551444131",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1551444131,
+        "name": null,
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        },
+        "category": "人行步道",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "footway",
+        "classification_basis": "OSM highway=footway",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.6456993,
+            24.1787479
+          ],
+          [
+            120.6456649,
+            24.178771
+          ],
+          [
+            120.6452495,
+            24.1787639
+          ],
+          [
+            120.6452279,
+            24.1787537
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1551444132",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1551444132,
+        "name": null,
+        "tags": {
+          "footway": "crossing",
+          "highway": "footway"
+        },
+        "category": "人行步道",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "footway",
+        "classification_basis": "OSM highway=footway",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.6457759,
+            24.1787486
+          ],
+          [
+            120.645732,
+            24.1787483
+          ],
+          [
+            120.6456993,
+            24.1787479
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1551444133",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1551444133,
+        "name": null,
+        "tags": {
+          "highway": "footway"
+        },
+        "category": "人行步道",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "footway",
+        "classification_basis": "OSM highway=footway",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.6456926,
+            24.178897
+          ],
+          [
+            120.6456649,
+            24.1788783
+          ],
+          [
+            120.6452389,
+            24.1788884
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1551444134",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1551444134,
+        "name": null,
+        "tags": {
+          "footway": "crossing",
+          "highway": "footway"
+        },
+        "category": "人行步道",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "footway",
+        "classification_basis": "OSM highway=footway",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.6457717,
+            24.1788972
+          ],
+          [
+            120.6457261,
+            24.1788976
+          ],
+          [
+            120.6456926,
+            24.178897
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1551444136",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1551444136,
+        "name": null,
+        "tags": {
+          "footway": "crossing",
+          "highway": "footway"
+        },
+        "category": "人行步道",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "footway",
+        "classification_basis": "OSM highway=footway",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.6465394,
+            24.178693
+          ],
+          [
+            120.646484,
+            24.1786927
+          ],
+          [
+            120.6464422,
+            24.1786937
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1551444137",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1551444137,
+        "name": null,
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway"
+        },
+        "category": "人行步道",
+        "kind": "road",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": "footway",
+        "classification_basis": "OSM highway=footway",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:15.494Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "名稱未知"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.6465293,
+            24.1788752
+          ],
+          [
+            120.6465257,
+            24.1789383
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4076395801",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4076395801,
+        "name": "雞蛋花",
+        "tags": {
+          "description": "夜鷺停泊區",
+          "leisure": "garden",
+          "name": "雞蛋花"
+        },
+        "category": "其他開放空間",
+        "kind": "green",
+        "height": null,
+        "levels": null,
+        "min_height": null,
+        "roof": {},
+        "height_source": null,
+        "road_type": null,
+        "classification_basis": "OSM leisure、landuse、natural、place、highway 或 waterway 標籤",
+        "source": "© OpenStreetMap contributors · ODbL",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "fetched_at": "2026-12-07T12:32:22.488Z",
+        "simulated": false,
+        "estimated": false,
+        "completeness": "有名稱"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6467025,
+          24.1790095
+        ]
+      }
+    }
+  ]
+}
